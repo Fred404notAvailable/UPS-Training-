@@ -1,0 +1,8 @@
+Correct pin Entered at 2026-11-02 09:48:53
+User Selected Balance check at 2026-11-02 09:48:56
+Correct pin Entered at 2026-11-02 09:51:57
+User selected Deposit at 2026-11-02 09:52:00
+Successfully Deposited using Cash at 2026-11-02 09:52:05
+Correct pin Entered at 2026-11-02 09:56:05 | Status: Success
+Deposited 20000 using Cash at 2026-11-02 09:56:14 | Status: Success
+Wrong pin Entered at 2026-11-02 09:56:22 | Status: Failed

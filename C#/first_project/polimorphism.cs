@@ -1,7 +1,7 @@
 using System;
 
 public class Polymor{
-    public int Add(int a, int b){
+    public  int Add(int a, int b){
         return a+b;
     }
     public double Add(double n1,double n2){

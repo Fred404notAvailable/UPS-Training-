@@ -3,7 +3,7 @@ using System;
 class Birds {
     string name;
 
-    public Birds(string name) {
+    public  Birds(string name) {
         this.name = name;
         Console.WriteLine("Birds Constructor");
         Console.WriteLine("Bird Name: " + name);
@@ -26,7 +26,7 @@ class Parrot : Birds {
 }
 
 class Sparrow : Birds {
-    public Sparrow(string name) : base(name) {
+    public  Sparrow(string name) : base(name) {
         Console.WriteLine("Sparrow Constructor");
     }
 
