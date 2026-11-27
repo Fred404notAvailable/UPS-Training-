@@ -1,0 +1,6 @@
+@UPS_DotNET_HostAddress = http://localhost:5093
+
+GET {{UPS_DotNET_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
