@@ -1,0 +1,31 @@
+@Admin_login_HostAddress = http://localhost:5268
+
+### Admin Login
+POST {{Admin_login_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "password123"
+}
+
+### Get All Products (Replace <JWT_TOKEN> with token from login)
+GET {{Admin_login_HostAddress}}/api/products
+Authorization: Bearer <JWT_TOKEN>
+
+### Create Product with Multiple Images
+POST {{Admin_login_HostAddress}}/api/products
+Authorization: Bearer <JWT_TOKEN>
+Content-Type: application/json
+
+{
+  "name": "Mechanical Keyboard",
+  "description": "RGB hot-swappable tactile mechanical keyboard",
+  "price": 3499.00,
+  "imageUrl": "https://placehold.co/300x200?text=Keyboard+Top",
+  "imageUrls": [
+    "https://placehold.co/300x200?text=Keyboard+Top",
+    "https://placehold.co/300x200?text=Keyboard+Side",
+    "https://placehold.co/300x200?text=Keyboard+Switches"
+  ]
+}
